@@ -13,7 +13,7 @@ Redis MQ 是一个基于 Redis 后端实现的消息队列的轻量级 Go 语言
 ## 安装
 
 ```bash
-go get github.com/yourusername/redismq
+go get github.com/pykelysia/redismq
 ```
 
 ## 使用方法
